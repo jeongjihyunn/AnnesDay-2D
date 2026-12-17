@@ -1,0 +1,7 @@
+{
+"name": "",
+    "nowStg": 0,
+    "Stage1Clear": false,
+    "Stage2Clear": false,
+    "Stage3Clear": false,
+}

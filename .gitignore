@@ -1,0 +1,27 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.apk
+*.unitypackage
+.DS_Store
+
+# Third-party assets (not redistributed, see README)
+/Assets/HobiSoLoved/
+/Assets/HobiSoLoved.meta
+/Assets/온글잎 박다현체.ttf
+/Assets/온글잎 박다현체.ttf.meta
+/Assets/온글잎 박다현체 SDF.asset
+/Assets/온글잎 박다현체 SDF.asset.meta
